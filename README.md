@@ -2,7 +2,7 @@
 
 Paste an Android crash log. Crash Assistant finds similar crashes in 1,190 real bug reports and explains the likely cause.
 
-**[Try it live](https://crash-assistant-tjdxqpe7sbhdsmcvep9ysq.streamlit.app/)**
+**[Try it live](https://android-crash-assistant.streamlit.app/)**
 
 ## How it works
 
