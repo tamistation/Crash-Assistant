@@ -56,6 +56,8 @@ st.caption("Don't paste private logs. They are sent to Google's Gemini AI.")
 
 if clicked and not crash.strip():
     st.warning("Paste a crash log first, or try the example.")
+elif clicked and "Exception" not in crash and "Error" not in crash:
+    st.warning("This doesn't look like a crash log. Paste one, or try the example.")
 elif clicked:
     matches = find_similar(crash, get_reports())
     matches = matches[matches["Score"] > 0]
