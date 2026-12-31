@@ -17,7 +17,12 @@ def load_reports():
         "TrustServerCertificate=yes;"
     )
     reports = pd.read_sql(
-        "SELECT IssueNumber, Title, Body, Url FROM Reports", connection
+        """
+        SELECT a.Name AS App, r.IssueNumber, r.Title, r.Body, r.Url
+        FROM Reports r
+        JOIN Apps a ON a.AppId = r.AppId
+        """,
+        connection,
     )
     connection.close()
     reports["RootCause"] = reports["Body"].apply(find_exception)
@@ -50,5 +55,5 @@ if __name__ == "__main__":
     print("Root cause:", find_exception(crash))
     print("\nMost similar past crashes:")
     for _, row in find_similar(crash, load_reports()).iterrows():
-        print(f"{row['Score']:.2f}  #{row['IssueNumber']}  {row['Title']}")
+        print(f"{row['Score']:.2f}  {row['App']} #{row['IssueNumber']}  {row['Title']}")
         print(f"      {row['RootCause']}  {row['Url']}")
