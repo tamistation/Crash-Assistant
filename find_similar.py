@@ -1,3 +1,5 @@
+import re
+
 import pandas as pd
 import pyodbc
 from sklearn.feature_extraction.text import TfidfVectorizer
@@ -29,18 +31,33 @@ def load_reports():
     return reports
 
 
+def keep_crash_lines(title, body):
+    """Keep the title and the lines that describe the crash. Drop the rest."""
+    pattern = r"\bat [\w.$]+\(|Caused by|Exception|Error"
+    lines = [line for line in body.split("\n") if re.search(pattern, line)]
+    if not lines:
+        return title + "\n" + body  # no crash log, so use the description
+    return title + "\n" + "\n".join(lines)
+
+
+def make_vectorizer():
+    """Build the word search. It reads names like java.lang.Foo as one word."""
+    return TfidfVectorizer(
+        stop_words="english",                  # ignore words like "the" and "is"
+        token_pattern=r"[A-Za-z_][\w.$]{2,}",  # whole names, no line numbers
+        sublinear_tf=True,                     # repeating a word counts less
+    )
+
+
 def find_similar(crash, reports, top=5):
     """Return the past reports most similar to a new crash."""
-    # 1. Turn every past report into numbers, based on its words
-    vectorizer = TfidfVectorizer(
-        stop_words="english",             # ignore words like "the" and "is"
-        token_pattern=r"[A-Za-z]{3,}",    # words only: no times or line numbers
-        sublinear_tf=True,                # repeating a word 50 times counts less
-    )
-    past = vectorizer.fit_transform(reports["Title"] + " " + reports["Body"])
+    # 1. Clean every past report, then turn it into numbers
+    texts = [keep_crash_lines(t, b) for t, b in zip(reports["Title"], reports["Body"])]
+    vectorizer = make_vectorizer()
+    past = vectorizer.fit_transform(texts)
 
     # 2. Do the same to the new crash, then compare it with every report
-    new = vectorizer.transform([crash])
+    new = vectorizer.transform([keep_crash_lines("", crash)])
     results = reports.copy()
     results["Score"] = cosine_similarity(new, past)[0]
 
