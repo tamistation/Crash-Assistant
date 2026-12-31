@@ -64,6 +64,10 @@ elif clicked:
 
     with st.spinner("Reading the crash. This can take a minute..."):
         answer = ask_ai(build_prompt(crash, matches))
+        
+    if answer and "NOT A CRASH" in answer[:40]:
+        st.info(answer)
+        st.stop()  # no crash, so don't show similar ones
 
     st.subheader(find_exception(crash) or "No exception found in this log")
     if answer:
