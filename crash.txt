@@ -1,0 +1,7 @@
+FATAL EXCEPTION: main
+Process: com.ichi2.anki, PID: 12345
+java.lang.RuntimeException: Unable to start activity ComponentInfo{com.ichi2.anki/com.ichi2.anki.NoteEditor}
+    at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3270)
+Caused by: java.lang.NullPointerException: Attempt to invoke virtual method on a null object reference
+    at com.ichi2.anki.NoteEditor.onCreate(NoteEditor.java:412)
+    at android.app.Activity.performCreate(Activity.java:7136)
