@@ -1,7 +1,9 @@
 FATAL EXCEPTION: main
-Process: com.ichi2.anki, PID: 12345
-java.lang.RuntimeException: Unable to start activity ComponentInfo{com.ichi2.anki/com.ichi2.anki.NoteEditor}
-    at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3270)
-Caused by: java.lang.NullPointerException: Attempt to invoke virtual method on a null object reference
-    at com.ichi2.anki.NoteEditor.onCreate(NoteEditor.java:412)
-    at android.app.Activity.performCreate(Activity.java:7136)
+Process: com.ichi2.anki.debug, PID: 21699
+java.lang.IllegalStateException: Cannot call this method while RecyclerView is computing a layout or scrolling
+    at androidx.recyclerview.widget.RecyclerView.assertNotInLayoutOrScroll(RecyclerView.java:3587)
+    at androidx.recyclerview.widget.RecyclerView$RecyclerViewDataObserver.onItemRangeChanged(RecyclerView.java:6167)
+    at androidx.recyclerview.widget.RecyclerView$Adapter.notifyItemRangeChanged(RecyclerView.java:8259)
+    at com.ichi2.anki.browser.BrowserColumnSelectionAdapter.refreshDataset(BrowserColumnSelectionAdapter.kt:117)
+    at com.ichi2.anki.browser.BrowserColumnSelectionFragment$setupRecyclerView$callback$1.clearView(BrowserColumnSelectionFragment.kt:190)
+    at androidx.recyclerview.widget.ItemTouchHelper$3.onAnimationEnd(ItemTouchHelper.java:652)
