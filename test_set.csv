@@ -1,0 +1,51 @@
+App	IssueNumber	Title	RootCause	Url	KnownCause	KnownFix
+AntennaPod	8080	New main thread IO restrictions crash the app on next item playback	RuntimeException	https://github.com/AntennaPod/AntennaPod/issues/8080	The app read the database on the main thread	Partly fixed in pull request #8091
+AnkiDroid	1713	NPE on TouchEvent	NullPointerException	https://github.com/ankidroid/Anki-Android/issues/1713		
+Signal	6043	getActiveNotifications() throws an NPE on Android 6.0.1 (mostly Motorola ROMs)	NullPointerException	https://github.com/signalapp/Signal-Android/issues/6043		
+Signal	8997	Signal crashes on opening	SQLiteException	https://github.com/signalapp/Signal-Android/issues/8997		
+Signal	5829	Crash while browsing GIFs (GIPHY)	NullPointerException	https://github.com/signalapp/Signal-Android/issues/5829		
+Thunderbird	1629	Attempting to save an attachment causes K-9 to enter a download loop	IllegalStateException	https://github.com/thunderbird/thunderbird-android/issues/1629		
+Signal	11526	"NullPointerException related to voice messages on startup, version 5.20.1"	NullPointerException	https://github.com/signalapp/Signal-Android/issues/11526		
+AnkiDroid	2822	"android.database.sqlite.SQLiteException: no such table: col (code 1): , while compiling: SELECT ver FROM col at com.ichi2.anki.AnkiDb.queryScalar(AnkiDb.java:121)"	SQLiteException	https://github.com/ankidroid/Anki-Android/issues/2822		
+WordPress	7041	Crash report 9.0 - 9.0.1: SecurityException in MediaBrowserActivity	RuntimeException	https://github.com/wordpress-mobile/WordPress-Android/issues/7041		
+AnkiDroid	17999	Card Browser: crash when managing columns	IllegalStateException	https://github.com/ankidroid/Anki-Android/issues/17999		
+Signal	12954	App crashes on new device soon after Account Transfer is complete	SQLiteException	https://github.com/signalapp/Signal-Android/issues/12954		
+Signal	2853	Crash on verify contact	NullPointerException	https://github.com/signalapp/Signal-Android/issues/2853		
+WordPress	6346	Crash report 7.8: out of bound in AztecEditorFragment.onMediaUploadProgress	EventBusException	https://github.com/wordpress-mobile/WordPress-Android/issues/6346		
+Signal	8088	"android.database.CursorIndexOutOfBoundsException: Index 0 requested, with a size of 0"	CursorIndexOutOfBoundsException	https://github.com/signalapp/Signal-Android/issues/8088		
+Signal	13034	"Signal crashes at db migration V191_UniqueMessageMigrationV2.kt with ""SQLiteLog: (267) statement aborts at 10: [...]"""	IllegalStateException	https://github.com/signalapp/Signal-Android/issues/13034		
+WordPress	754	CommentListFragment: ArrayIndexOutOfBoundsException	ArrayIndexOutOfBoundsException	https://github.com/wordpress-mobile/WordPress-Android/issues/754		
+Thunderbird	2935	Import settings crashes on older phones	SuperNotCalledException	https://github.com/thunderbird/thunderbird-android/issues/2935		
+AnkiDroid	9386	[Bug] Can't import .colpkg collection if it uses V2 Scheduler	AssertionError	https://github.com/ankidroid/Anki-Android/issues/9386		
+Signal	9876	Registering leads to signal crash	SmsReceiveJob$NotReadyException	https://github.com/signalapp/Signal-Android/issues/9876		
+NewPipe	8748	Crash loop when starting a download	NullPointerException	https://github.com/TeamNewPipe/NewPipe/issues/8748		
+WordPress	5821	Crash report 7.2: IllegalArgumentException: reportSizeConfigurations 	IllegalArgumentException	https://github.com/wordpress-mobile/WordPress-Android/issues/5821		
+NewPipe	6407	App crashes if opened after a long time (booted from RAM?)	NoSuchMethodException	https://github.com/TeamNewPipe/NewPipe/issues/6407		
+AnkiDroid	2162	OutOfMemoryError in BasicHttpSyncer.stream2String	OutOfMemoryError	https://github.com/ankidroid/Anki-Android/issues/2162		
+AnkiDroid	3543	Badly hosed database crashes AnkiDroid	StackOverflowError	https://github.com/ankidroid/Anki-Android/issues/3543		
+WordPress	6002	Crash report 7.4: NullPointerException in NetworkImageView.loadImageIfNecessary	NullPointerException	https://github.com/wordpress-mobile/WordPress-Android/issues/6002		
+AntennaPod	1073	AntennaPod crashed on Android 5.1.1	IllegalStateException	https://github.com/AntennaPod/AntennaPod/issues/1073		
+AnkiDroid	1227	Crash on answering cards	NoSuchElementException	https://github.com/ankidroid/Anki-Android/issues/1227		
+AnkiDroid	2287	Crash when starting DeckOptions	NullPointerException	https://github.com/ankidroid/Anki-Android/issues/2287		
+Thunderbird	9809	App crashes when setting new archive folder via swipe when no connection	ErrnoException	https://github.com/thunderbird/thunderbird-android/issues/9809		
+AnkiDroid	3568	Crash after sync	NullPointerException	https://github.com/ankidroid/Anki-Android/issues/3568		
+WordPress	5969	"Crash report 7.4,7.3: IndexOutOfBoundsException: Inconsistency detected. Invalid view holder adapter"	IndexOutOfBoundsException	https://github.com/wordpress-mobile/WordPress-Android/issues/5969		
+Thunderbird	1452	Crashes on startup and then corrupts/loses accounts and settings	NullPointerException	https://github.com/thunderbird/thunderbird-android/issues/1452		
+WordPress	13662	IllegalArgumentException: Required value was null	IllegalArgumentException	https://github.com/wordpress-mobile/WordPress-Android/issues/13662		
+Thunderbird	4738	Crash with v5.711	ClassNotFoundException	https://github.com/thunderbird/thunderbird-android/issues/4738		
+WordPress	7397	Crash on v9.1.1-9.4: ClassNotFoundException in Google SignIn	RuntimeException	https://github.com/wordpress-mobile/WordPress-Android/issues/7397		
+WordPress	6583	Crash: SecurityException in ImageUtils.getWPImageSpanThumbnailFromFilePath	SecurityException	https://github.com/wordpress-mobile/WordPress-Android/issues/6583		
+Thunderbird	4558	unable to change the account	BadParcelableException	https://github.com/thunderbird/thunderbird-android/issues/4558		
+NewPipe	6450	The app crashes when opening a video.	NoSuchMethodException	https://github.com/TeamNewPipe/NewPipe/issues/6450		
+Thunderbird	9547	Fix migration to ensure avatar type is set	IllegalArgumentException	https://github.com/thunderbird/thunderbird-android/issues/9547		
+Thunderbird	7988	Can't open the app	NullPointerException	https://github.com/thunderbird/thunderbird-android/issues/7988		
+Thunderbird	4352	Crash when starting without configured account	MessagingException	https://github.com/thunderbird/thunderbird-android/issues/4352		
+AntennaPod	5234	App crashes upon startup	IOException	https://github.com/AntennaPod/AntennaPod/issues/5234		
+NewPipe	3368	"Instead of crashing, or showing an error, can Newpipe just... not scroll?"	IllegalArgumentException	https://github.com/TeamNewPipe/NewPipe/issues/3368		
+NewPipe	5155	Issue while copying text in description of a video	IndexOutOfBoundsException	https://github.com/TeamNewPipe/NewPipe/issues/5155		
+AntennaPod	7722	Weird NoClassDefFoundError issues	ClassNotFoundException	https://github.com/AntennaPod/AntennaPod/issues/7722		
+AntennaPod	133	AntennaPod crashes during wakeup when in landscape (on Nexus 7)	IllegalArgumentException	https://github.com/AntennaPod/AntennaPod/issues/133		
+AntennaPod	2923	Crash when selecting back button behavior	NullPointerException	https://github.com/AntennaPod/AntennaPod/issues/2923		
+NewPipe	11183	[Bandcamp] NetworkOnMainThreadException when rotating screen on artist/channel page	NetworkOnMainThreadException	https://github.com/TeamNewPipe/NewPipe/issues/11183		
+AntennaPod	3025	ExoPlayer race conditions crash	IllegalStateException	https://github.com/AntennaPod/AntennaPod/issues/3025		
+AntennaPod	1331	OutOfMemory error in background caused spurious force close (without UI running)	OutOfMemoryError	https://github.com/AntennaPod/AntennaPod/issues/1331		
