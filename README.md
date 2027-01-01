@@ -29,6 +29,9 @@ Embeddings didn't beat keyword search here. Cleaning the text helped most.
 
 - Named the right class and line: 9 of 10
 - Invented a report: 0 of 10
+- Wrongly rejected a real crash: 0 of 10
+
+Testing also found two problems, both fixed by changing the prompt: the AI treated a handled error as a crash, and it once suggested deleting a database without warning that users could lose data.
 
 ## Limits
 
@@ -52,3 +55,4 @@ Create a `.env` file containing `GEMINI_API_KEY=your-key`, then run:
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
